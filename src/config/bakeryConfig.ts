@@ -43,8 +43,8 @@ export const STORE_INFO = {
    * Ganti dengan nomor WhatsApp Admin Folajojo Bakery (format internasional tanpa '+', diawali 62).
    * Contoh: '6281248001234'
    */
-  whatsappNumber: '6281234567890',
-  whatsappDisplay: '0812-3456-7890 (Placeholder Admin)',
+  whatsappNumber: '6281268881915',
+  whatsappDisplay: '0812-6888-1915',
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=Jl.+Soa+Siu+No.+17+Dok+IV+Jayapura',
 } as const;
