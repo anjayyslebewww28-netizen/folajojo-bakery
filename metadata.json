@@ -1,0 +1,6 @@
+{
+  "name": "Folajojo Bakery",
+  "description": "Katalog menu roti hangat dan pemesanan WhatsApp Folajojo Bakery, kios kontainer merah di Jl. Soa Siu No. 17, Dok IV, Jayapura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
